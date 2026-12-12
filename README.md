@@ -38,22 +38,22 @@ Total: **342,292** lines of code across **1360** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,400 · **Forks**: 963 · **Open issues**: 585 · **Contributors**: 134
+- **Stars**: 9,392 · **Forks**: 927 · **Open issues**: 586 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 208 · **Merged PRs**: 888 · **Open PRs**: 90 · **Closed issues**: 360 · **Open issues**: 225 · **Commits**: 980
+- **Releases**: 208 · **Merged PRs**: 888 · **Open PRs**: 92 · **Closed issues**: 361 · **Open issues**: 225 · **Commits**: 980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 20 | 32 | 26 | 53 | 24 |
-| last60d | 2026-10-12 | 25 | 162 | 71 | 83 | 99 | 163 |
-| 90d | 2026-09-12 | 57 | 306 | 87 | 176 | 156 | 310 |
-| last180d | 2026-06-14 | 100 | 621 | 90 | 345 | 223 | 626 |
-| 360d | 2025-12-16 | 100 | 886 | 90 | 360 | 225 | 978 |
-| last720d | 2024-12-21 | 100 | 886 | 90 | 360 | 225 | 980 |
+| 30d | 2026-11-12 | 0 | 20 | 34 | 26 | 52 | 24 |
+| last60d | 2026-10-13 | 24 | 158 | 72 | 80 | 98 | 163 |
+| 90d | 2026-09-13 | 55 | 306 | 89 | 176 | 153 | 310 |
+| last180d | 2026-06-15 | 100 | 621 | 92 | 345 | 223 | 626 |
+| 360d | 2025-12-17 | 100 | 886 | 92 | 361 | 225 | 978 |
+| last720d | 2024-12-22 | 100 | 886 | 92 | 361 | 225 | 980 |
 
 ## Release assets
 
@@ -67,10 +67,6 @@ Total: **342,292** lines of code across **1360** files in the top 5 languages.
 | [no-mistakes-v1.106.1-windows-amd64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-amd64.zip) | 15.7 MiB | `native/win/x64` |
 | [no-mistakes-v1.106.1-windows-arm64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-arm64.zip) | 14.4 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/no-mistakes). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for no-mistakes lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `no-mistakes` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +76,4 @@ Install metadata for no-mistakes lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:05:05Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:14:08Z._
