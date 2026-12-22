@@ -38,22 +38,22 @@ x install no-mistakes
 
 ## 流行度
 
-- **Star**: 9,434 · **Fork**: 907 · **开放 issue**: 595 · **贡献者**: 138
+- **Star**: 9,441 · **Fork**: 908 · **开放 issue**: 595 · **贡献者**: 138
 
 ## 累计统计
 
-- **发布数**: 208 · **已合并 PR**: 898 · **开放 PR**: 92 · **已关闭 issue**: 370 · **开放 issue**: 225 · **提交数**: 990
+- **发布数**: 208 · **已合并 PR**: 898 · **开放 PR**: 96 · **已关闭 issue**: 370 · **开放 issue**: 225 · **提交数**: 990
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 20 | 29 | 19 | 34 | 20 |
-| last60d | 2026-10-22 | 17 | 126 | 61 | 59 | 81 | 105 |
-| 90d | 2026-09-22 | 46 | 277 | 86 | 166 | 142 | 254 |
-| last180d | 2026-06-24 | 100 | 617 | 92 | 345 | 222 | 615 |
-| 360d | 2025-12-26 | 100 | 896 | 92 | 370 | 225 | 988 |
-| last720d | 2024-12-31 | 100 | 896 | 92 | 370 | 225 | 990 |
+| 30d | 2026-11-22 | 0 | 17 | 32 | 19 | 34 | 20 |
+| last60d | 2026-10-23 | 16 | 125 | 65 | 56 | 80 | 105 |
+| 90d | 2026-09-23 | 45 | 274 | 90 | 162 | 139 | 254 |
+| last180d | 2026-06-25 | 100 | 617 | 96 | 344 | 222 | 615 |
+| 360d | 2025-12-27 | 100 | 896 | 96 | 370 | 225 | 988 |
+| last720d | 2025-01-01 | 100 | 896 | 96 | 370 | 225 | 990 |
 
 ## Release 资产
 
@@ -67,6 +67,10 @@ x install no-mistakes
 | [no-mistakes-v1.106.1-windows-amd64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-amd64.zip) | 15.7 MiB | `native/win/x64` |
 | [no-mistakes-v1.106.1-windows-arm64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-arm64.zip) | 14.4 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/no-mistakes) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 no-mistakes 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `no-mistakes` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +80,4 @@ no-mistakes 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T03:29:00Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T05:03:07Z._
