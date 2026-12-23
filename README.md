@@ -14,11 +14,11 @@ x install no-mistakes
 
 ## Code insight
 
-Total: **344,907** lines of code across **1366** files in the top 5 languages.
+Total: **346,030** lines of code across **1370** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 334,683 | 36,525 | 29,842 | 1336 |
+| Go | 335,806 | 36,642 | 29,925 | 1340 |
 | Json | 9,138 | 0 | 0 | 21 |
 | Sh | 564 | 81 | 58 | 5 |
 | Python | 214 | 5 | 13 | 3 |
@@ -33,27 +33,27 @@ Total: **344,907** lines of code across **1366** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.111.0` (2026-10-31)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 9,441 · **Forks**: 908 · **Open issues**: 595 · **Contributors**: 138
+- **Stars**: 9,449 · **Forks**: 909 · **Open issues**: 595 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 208 · **Merged PRs**: 898 · **Open PRs**: 96 · **Closed issues**: 370 · **Open issues**: 225 · **Commits**: 990
+- **Releases**: 208 · **Merged PRs**: 902 · **Open PRs**: 95 · **Closed issues**: 374 · **Open issues**: 221 · **Commits**: 994
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 17 | 32 | 19 | 34 | 20 |
-| last60d | 2026-10-23 | 16 | 125 | 65 | 56 | 80 | 105 |
-| 90d | 2026-09-23 | 45 | 274 | 90 | 162 | 139 | 254 |
-| last180d | 2026-06-25 | 100 | 617 | 96 | 344 | 222 | 615 |
-| 360d | 2025-12-27 | 100 | 896 | 96 | 370 | 225 | 988 |
-| last720d | 2025-01-01 | 100 | 896 | 96 | 370 | 225 | 990 |
+| 30d | 2026-11-23 | 0 | 20 | 29 | 18 | 30 | 24 |
+| last60d | 2026-10-24 | 15 | 123 | 60 | 56 | 73 | 109 |
+| 90d | 2026-09-24 | 44 | 268 | 89 | 163 | 133 | 258 |
+| last180d | 2026-06-26 | 100 | 617 | 95 | 346 | 217 | 619 |
+| 360d | 2025-12-28 | 100 | 900 | 95 | 374 | 221 | 992 |
+| last720d | 2025-01-02 | 100 | 900 | 95 | 374 | 221 | 994 |
 
 ## Release assets
 
@@ -67,10 +67,6 @@ Total: **344,907** lines of code across **1366** files in the top 5 languages.
 | [no-mistakes-v1.106.1-windows-amd64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-amd64.zip) | 15.7 MiB | `native/win/x64` |
 | [no-mistakes-v1.106.1-windows-arm64.zip](https://github.com/kunchenguid/no-mistakes/releases/download/v1.106.1/no-mistakes-v1.106.1-windows-arm64.zip) | 14.4 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/no-mistakes). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for no-mistakes lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `no-mistakes` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +76,4 @@ Install metadata for no-mistakes lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:03:07Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:19:24Z._
