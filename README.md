@@ -14,11 +14,11 @@ x install no-mistakes
 
 ## Code insight
 
-Total: **346,030** lines of code across **1370** files in the top 5 languages.
+Total: **346,123** lines of code across **1370** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 335,806 | 36,642 | 29,925 | 1340 |
+| Go | 335,899 | 36,662 | 29,928 | 1340 |
 | Json | 9,138 | 0 | 0 | 21 |
 | Sh | 564 | 81 | 58 | 5 |
 | Python | 214 | 5 | 13 | 3 |
@@ -33,27 +33,27 @@ Total: **346,030** lines of code across **1370** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.111.0` (2026-10-31)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 9,449 · **Forks**: 909 · **Open issues**: 595 · **Contributors**: 139
+- **Stars**: 9,449 · **Forks**: 901 · **Open issues**: 596 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 208 · **Merged PRs**: 902 · **Open PRs**: 95 · **Closed issues**: 374 · **Open issues**: 221 · **Commits**: 994
+- **Releases**: 208 · **Merged PRs**: 903 · **Open PRs**: 97 · **Closed issues**: 374 · **Open issues**: 222 · **Commits**: 995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 20 | 29 | 18 | 30 | 24 |
-| last60d | 2026-10-24 | 15 | 123 | 60 | 56 | 73 | 109 |
-| 90d | 2026-09-24 | 44 | 268 | 89 | 163 | 133 | 258 |
-| last180d | 2026-06-26 | 100 | 617 | 95 | 346 | 217 | 619 |
-| 360d | 2025-12-28 | 100 | 900 | 95 | 374 | 221 | 992 |
-| last720d | 2025-01-02 | 100 | 900 | 95 | 374 | 221 | 994 |
+| 30d | 2026-11-24 | 0 | 21 | 31 | 18 | 29 | 25 |
+| last60d | 2026-10-25 | 14 | 114 | 61 | 52 | 73 | 110 |
+| 90d | 2026-09-25 | 42 | 260 | 91 | 157 | 132 | 259 |
+| last180d | 2026-06-27 | 100 | 615 | 97 | 343 | 218 | 620 |
+| 360d | 2025-12-29 | 100 | 901 | 97 | 374 | 222 | 993 |
+| last720d | 2025-01-03 | 100 | 901 | 97 | 374 | 222 | 995 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for no-mistakes lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:19:24Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:26:56Z._
