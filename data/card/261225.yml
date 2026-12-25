@@ -1,0 +1,168 @@
+about:
+  description: "git push no-mistakes"
+  license: MIT
+  homepage: https://kunchenguid.github.io/no-mistakes/
+  head: 4a60b18
+  archived: false
+  latestVersion: "v1.111.0"
+  latestRelease: "v1.106.1"
+  latestPrerelease: "v1.111.0"
+  collectedAt: 2026-12-25T04:05:26Z
+timeline:
+  created: 2026-04-05
+  lastCommit: 2026-12-25
+  lastVersion: 2026-11-05
+  lastRelease: 2026-10-31
+  lastPrerelease: 2026-11-05
+popularity:
+  star: 9458
+  watcher: 24
+  fork: 904
+  release: 208
+  contributor: 141
+  pullRequest: 1333
+  issue: 598
+language:
+  Go: 14967243
+  Shell: 24239
+  Python: 10959
+  Makefile: 5831
+  Go Template: 5446
+  Nix: 2617
+  TypeScript: 1515
+  Tape: 1398
+  Batchfile: 107
+totalBytes: 15019355
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 0
+    mergedPR: 27
+    openPR: 28
+    closedIssue: 20
+    openIssue: 27
+    commit: 31
+  last60d:
+    since: 2026-10-26
+    release: 13
+    mergedPR: 113
+    openPR: 58
+    closedIssue: 55
+    openIssue: 71
+    commit: 116
+  last90d:
+    since: 2026-09-26
+    release: 41
+    mergedPR: 261
+    openPR: 91
+    closedIssue: 155
+    openIssue: 131
+    commit: 265
+  last180d:
+    since: 2026-06-28
+    release: 100
+    mergedPR: 616
+    openPR: 97
+    closedIssue: 346
+    openIssue: 215
+    commit: 626
+  last360d:
+    since: 2025-12-30
+    release: 100
+    mergedPR: 907
+    openPR: 97
+    closedIssue: 378
+    openIssue: 220
+    commit: 999
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 907
+    openPR: 97
+    closedIssue: 378
+    openIssue: 220
+    commit: 1001
+total:
+  release: 208
+  mergedPR: 909
+  openPR: 97
+  closedIssue: 378
+  openIssue: 220
+  commit: 1001
+---
+path: /home/runner/.x-repo/github.com/kunchenguid/no-mistakes
+collectedAt: 2026-12-25T04:05:32Z
+loc:
+  Go:
+    code: 337990
+    comments: 36891
+    blanks: 30093
+    files: 1353
+  Json:
+    code: 9138
+    comments: 0
+    blanks: 0
+    files: 21
+  Sh:
+    code: 568
+    comments: 83
+    blanks: 58
+    files: 7
+  Python:
+    code: 214
+    comments: 5
+    blanks: 13
+    files: 3
+  Makefile:
+    code: 90
+    comments: 24
+    blanks: 19
+    files: 1
+  Nix:
+    code: 77
+    comments: 4
+    blanks: 7
+    files: 3
+  JavaScript:
+    code: 66
+    comments: 0
+    blanks: 1
+    files: 1
+  TypeScript:
+    code: 38
+    comments: 0
+    blanks: 2
+    files: 2
+  PowerShell:
+    code: 34
+    comments: 0
+    blanks: 9
+    files: 1
+  Batch:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Css:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 10458
+    blanks: 4255
+    files: 62
+  Text:
+    code: 0
+    comments: 619
+    blanks: 120
+    files: 6
+total:
+  code: 348826
+  comments: 48161
+  blanks: 34652
+  files: 1462
+---
+
+---
